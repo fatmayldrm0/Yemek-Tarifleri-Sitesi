@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="En lezzetli yemek tarifleri burada! Kahvaltılıklar, ana yemekler, tatlılar ve daha fazlası için tariflerimizi keşfedin.">
+    <title>Kahvaltı Tarifleri</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script1.js" defer></script>
+    <script src="chatbot.js" defer></script>
+    <link rel="icon" href="yemekler/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Lezzetli Yemek Tarifleri</div>
+
+        <div class="nav-container">
+        <nav>
+            <ul class="orta-menu">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+              <!-- Arama çubuğu buraya eklendi -->
+              <div class="arama-formu">
+                <i class="fas fa-search arama-ikonu"></i>
+                <input type="text" id="aramaKutusu" placeholder="Tarif ara...">
+                <ul id="sonucListesi" class="sonuc-listesi"></ul>
+              </div>
+    </div>
+  </header>
+
+    <main>
+        <aside class="kategori-sutun">
+            <h2>Kategoriler</h2>            
+            <ul>
+                <li><img src="yemekler/patateskroket.jpg" alt="Aperatifler Resim"> <a href="aperatifler.html">Aperatifler</a></li>
+                <li><img src="yemekler/tonbaliklisalata.jpg" alt="Diyet Yemekleri Resim"> <a href="diyetyemekleri.html">Diyet Yemekleri</a></li>
+                <li><img src="yemekler/kahvalti.jpg" alt="Kahvaltı Resim"> <a href="kahvalti.html">Kahvaltı</a></li>
+                <li><img src="yemekler/domatescorbasi.jpg" alt="Çorba Resim"> <a href="corbalar.html">Çorbalar</a></li>
+                <li><img src="yemekler/iclikofte.jpg" alt="Ana Yemekler Resim"> <a href="anayemekler.html">Ana Yemekler</a></li>
+                <li><img src="yemekler/fistiklikadayif.jpg" alt="Tatlılar Resim"> <a href="tatlilar.html">Tatlılar</a></li>
+                <li><img src="yemekler/icecekler.jpg" alt="İçecekler Resim"> <a href="icecekler.html">İçecekler</a></li>
+            </ul>
+        </aside>
+
+        <div class="icerik-alani">
+
+            <section class="populer-tarifler">
+            <h3>Kahvaltı Tarifleri</h3>
+            <div class="tarifler-container">
+                <div class="tarif-kart">
+                    <a href="x.menemen.html">
+                    <img src="yemekler/menemen.jpg" alt="Menemen">
+                </a>
+                    <p>Menemen</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.patatesligozleme.html">
+                    <img src="yemekler/patatesligozleme.jpg" alt="Patatesli Gözleme">
+                </a>
+                    <p>Patatesli Gözleme</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.krep.html">
+                    <img src="yemekler/krep.jpg" alt="Krep">
+                </a>
+                    <p>Krep</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.serpmeborek.html">
+                    <img src="yemekler/serpmebörek.jpg" alt="Serpme Börek">
+                </a>
+                    <p>Serpme Börek</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.pankek.html">
+                    <img src="yemekler/pankek.jpg" alt="Pankek">
+                </a>
+                    <p>Pankek</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.akdeniztost.html">
+                    <img src="yemekler/akdeniztost.jpg" alt="Akdeniz Tostu">
+                </a>
+                    <p>Akdeniz Tostu</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.mihlama.html">
+                    <img src="yemekler/mihlama.jpg" alt="Mıhlama">
+                </a>
+                    <p>Mıhlama</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.pacangaboregi.html">
+                    <img src="yemekler/pacangaböregi.jpg" alt="Paçanga Böreği">
+                </a>
+                    <p>Paçanga Böreği</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.simitsandvic.html">
+                    <img src="yemekler/simitsandvic.jpg" alt="Simit Sandviç">
+                </a>
+                    <p>Simit Sandviç</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.omlet.html">
+                    <img src="yemekler/omlet.jpg" alt="Omlet">
+                </a>
+                    <p>Omlet</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.milföy.html">
+                    <img src="yemekler/milfoy.jpg" alt="Milföy">
+                </a>
+                    <p>Milföy</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.pamukpogaca.html">
+                    <img src="yemekler/pamukpogaca.jpg" alt="Pamuk Poğaça">
+                </a> 
+                    <p>Pamuk Poğaça</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.firindaekmekpizza.html">
+                    <img src="yemekler/firindaekmekpizza.jpg" alt="Fırında Ekmek Pizza">
+                </a>
+                    <p>Fırında Ekmek Pizza</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.kiymaliborek.html">
+                    <img src="yemekler/kiymalibörek.jpg" alt="Kıymalı Börek">
+                </a>
+                    <p>Kıymalı Börek</p>
+                </div>
+                <div class="tarif-kart">
+                    <a href="x.pisi.html">
+                    <img src="yemekler/pisi.jpg" alt="Pişi">
+                </a>
+                    <p>Pişi</p>
+                </div>
+            </div>
+            </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lezzetli Yemek Tarifleri</p>
+        <p>Tüm hakları saklıdır.</p>
+
+        <div class="sosyal-medya">
+            <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+          </div>
+    </footer>
+<!-- Chatbot simgesi -->
+<div id="chatbot-toggle">
+    <i class="fas fa-comment-alt"></i>
+  </div>
+  
+  <!-- Chatbot penceresi -->
+  <div id="chatbot-container" class="hidden">
+    <div id="chatbot-header">
+      <span>Yemek Asistanı</span>
+      <button id="chatbot-close">&times;</button>
+    </div>
+    <div id="chatbot-messages"></div>
+    <div id="chatbot-input-container">
+      <input type="text" id="chatbot-input" placeholder="Bir malzeme yazın..." />
+      <button id="chatbot-send">Gönder</button>
+    </div>
+  </div>
+</body>
+</html>

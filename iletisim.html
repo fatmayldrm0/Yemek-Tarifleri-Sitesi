@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Lezzetli Yemek Tarifleri - İletişim">
+    <title>İletişim | Lezzetli Yemek Tarifleri</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script1.js" defer></script>
+    <script src="chatbot.js" defer></script>
+    <link rel="icon" href="yemekler/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* Başarı mesajı kutusunun stili */
+        #success-message {
+            background-color: #28a745; /* Yeşil renk */
+            color: white;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+            font-size: 16px;
+            display: none; /* Başlangıçta gizli */
+            text-align: center;
+        }
+
+        #success-message p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Lezzetli Yemek Tarifleri</div>
+
+        <div class="nav-container">
+        <nav>
+            <ul class="orta-menu">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+              <!-- Arama çubuğu buraya eklendi -->
+              <div class="arama-formu">
+                <i class="fas fa-search arama-ikonu"></i>
+                <input type="text" id="aramaKutusu" placeholder="Tarif ara...">
+                <ul id="sonucListesi" class="sonuc-listesi"></ul>
+              </div>
+    </div>
+  </header>
+
+    <main>
+        <aside class="kategori-sutun">
+            <h2>Kategoriler</h2>            
+            <ul>
+                <li><img src="yemekler/patateskroket.jpg" alt="Aperatifler Resim"> <a href="aperatifler.html">Aperatifler</a></li>
+                <li><img src="yemekler/tonbaliklisalata.jpg" alt="Diyet Yemekleri Resim"> <a href="diyetyemekleri.html">Diyet Yemekleri</a></li>
+                <li><img src="yemekler/kahvalti.jpg" alt="Kahvaltı Resim"> <a href="kahvalti.html">Kahvaltı</a></li>
+                <li><img src="yemekler/domatescorbasi.jpg" alt="Çorba Resim"> <a href="corbalar.html">Çorbalar</a></li>
+                <li><img src="yemekler/iclikofte.jpg" alt="Ana Yemekler Resim"> <a href="anayemekler.html">Ana Yemekler</a></li>
+                <li><img src="yemekler/fistiklikadayif.jpg" alt="Tatlılar Resim"> <a href="tatlilar.html">Tatlılar</a></li>
+                <li><img src="yemekler/icecekler.jpg" alt="İçecekler Resim"> <a href="icecekler.html">İçecekler</a></li>
+            </ul>
+        </aside>
+
+    <main class="iletisim-main">
+        <section class="iletisim-section">
+            <h1>İletişim</h1>
+            <p>Bizimle iletişime geçmek için aşağıdaki formu doldurabilirsiniz. Sorularınızı veya geri bildiriminizi bize iletmekten çekinmeyin!</p>
+
+            <h2>İletişim Formu</h2>
+            <form id="contact-form" onsubmit="return handleSubmit(event)">
+                <div class="form-group">
+                    <label for="ad">Adınız:</label>
+                    <input type="text" id="ad" name="ad" required placeholder="Adınızı girin">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-posta:</label>
+                    <input type="email" id="email" name="email" required placeholder="E-posta adresinizi girin">
+                </div>
+
+                <div class="form-group">
+                    <label for="mesaj">Mesajınız:</label>
+                    <textarea id="mesaj" name="mesaj" rows="6" required placeholder="Mesajınızı buraya yazın"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Gönder</button>
+                </div>
+            </form>
+
+            <!-- Başarı mesajı kutusu -->
+            <div id="success-message">
+                <p>Mesajınız başarıyla gönderildi! Teşekkür ederiz.</p>
+            </div>
+
+            <h2>İletişim Bilgilerimiz</h2>
+            <p><strong>E-posta:</strong> <a href="mailto:info@lezzetliyemektarifleri.com">info@lezzetliyemektarifleri.com</a></p>
+            <p><strong>Telefon:</strong> +90 123 456 78 90</p>
+            <p><strong>Adres:</strong> Gaziantep, Türkiye</p>
+        </section>
+    </main>
+</main>
+
+    <footer>
+        <p>&copy; 2025 Lezzetli Yemek Tarifleri</p>
+        <p>Tüm hakları saklıdır.</p>
+
+        <div class="sosyal-medya">
+            <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault(); // Sayfanın yenilenmesini engeller
+
+            // Form elemanlarını alıyoruz
+            const form = document.getElementById('contact-form');
+            const successMessage = document.getElementById('success-message');
+
+            // Formu temizliyoruz
+            form.reset();
+
+            // Başarı mesajını gösteriyoruz
+            successMessage.style.display = 'block';
+
+            // Başarı mesajı 5 saniye sonra kaybolur
+            setTimeout(() => {
+                successMessage.style.display = 'none';
+            }, 5000);
+
+            return false; // Formun normal şekilde gönderilmesini engeller
+        }
+    </script>
+    <!-- Chatbot simgesi -->
+<div id="chatbot-toggle">
+    <i class="fas fa-comment-alt"></i>
+  </div>
+  
+  <!-- Chatbot penceresi -->
+  <div id="chatbot-container" class="hidden">
+    <div id="chatbot-header">
+      <span>Yemek Asistanı</span>
+      <button id="chatbot-close">&times;</button>
+    </div>
+    <div id="chatbot-messages"></div>
+    <div id="chatbot-input-container">
+      <input type="text" id="chatbot-input" placeholder="Bir malzeme yazın..." />
+      <button id="chatbot-send">Gönder</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Kağıtta Palamut Kebabı tarifi ile fırında pişen sağlıklı ve nefis bir balık yemeği hazırlayın.">
+    <title>Kağıtta Palamut Kebabı Tarifi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script1.js" defer></script>
+    <script src="chatbot.js" defer></script>
+    <link rel="icon" href="yemekler/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="tarifler">
+    <header>
+        <div class="logo">Lezzetli Yemek Tarifleri</div>
+        <div class="nav-container">
+            <nav>
+                <ul class="orta-menu">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="arama-formu">
+                <i class="fas fa-search arama-ikonu"></i>
+                <input type="text" id="aramaKutusu" placeholder="Tarif ara...">
+                <ul id="sonucListesi" class="sonuc-listesi"></ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <aside class="kategori-sutun">
+            <h2>Kategoriler</h2>
+            <ul>
+                <li><img src="yemekler/patateskroket.jpg" alt="Aperatifler Resim"> <a href="aperatifler.html">Aperatifler</a></li>
+                <li><img src="yemekler/tonbaliklisalata.jpg" alt="Diyet Yemekleri Resim"> <a href="diyetyemekleri.html">Diyet Yemekleri</a></li>
+                <li><img src="yemekler/kahvalti.jpg" alt="Kahvaltı Resim"> <a href="kahvalti.html">Kahvaltı</a></li>
+                <li><img src="yemekler/domatescorbasi.jpg" alt="Çorba Resim"> <a href="corbalar.html">Çorbalar</a></li>
+                <li><img src="yemekler/iclikofte.jpg" alt="Ana Yemekler Resim"> <a href="anayemekler.html">Ana Yemekler</a></li>
+                <li><img src="yemekler/fistiklikadayif.jpg" alt="Tatlılar Resim"> <a href="tatlilar.html">Tatlılar</a></li>
+                <li><img src="yemekler/icecekler.jpg" alt="İçecekler Resim"> <a href="icecekler.html">İçecekler</a></li>
+            </ul>
+        </aside>
+
+        <div class="tarif-container">
+            <h1>Kağıtta Palamut Kebabı Tarifi</h1>
+            <img src="yemekler/kagıttapalamutkebabı.jpg" alt="Kağıtta Palamut Kebabı">
+
+            <div class="bilgi">
+                <div><strong>Kişi Sayısı:</strong> 2</div>
+                <div><strong>Hazırlık Süresi:</strong> 15 dakika</div>
+                <div><strong>Pişirme Süresi:</strong> 25 dakika</div>
+            </div>
+
+            <h2><i class="fas fa-shopping-cart"></i>Kağıtta Palamut Kebabı İçin Malzemeler</h2>
+            <ul>
+                <li>2 adet palamut (dilimlenmiş)</li>
+                <li>1 adet kuru soğan (halka doğranmış)</li>
+                <li>1 adet domates (doğranmış)</li>
+                <li>1 adet yeşil biber</li>
+                <li>2 diş sarımsak (ezilmiş)</li>
+                <li>2 yemek kaşığı zeytinyağı</li>
+                <li>1 çay kaşığı tuz</li>
+                <li>1 çay kaşığı karabiber</li>
+                <li>1 tatlı kaşığı kekik</li>
+                <li>Pişirme kağıdı</li>
+            </ul>
+
+            <h2><i class="fas fa-utensils"></i>Kağıtta Palamut Kebabı Nasıl Yapılır?</h2>
+            <ol>
+                <li>Fırını 180°C’ye ısıtın.</li>
+                <li>Palamut dilimlerini yıkayıp kurulayın ve tuzlayın.</li>
+                <li>Pişirme kağıdının üzerine soğan, domates, biber ve sarımsakları yerleştirin.</li>
+                <li>Üzerine palamut dilimlerini dizin. Zeytinyağı ve baharatları ekleyin.</li>
+                <li>Kağıdı bohça gibi kapatıp fırın tepsisine yerleştirin.</li>
+                <li>Önceden ısıtılmış fırında 25 dakika pişirin.</li>
+                <li>Sıcak servis yapın.</li>
+            </ol>
+
+            <h2><i class="fas fa-concierge-bell"></i>Afiyet Olsun!</h2>
+
+            <p class="kalori">Bir porsiyon: yaklaşık 280 kalori</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lezzetli Yemek Tarifleri</p>
+        <p>Tüm hakları saklıdır.</p>
+        <div class="sosyal-medya">
+            <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>    
+    <!-- Chatbot simgesi -->
+<div id="chatbot-toggle">
+    <i class="fas fa-comment-alt"></i>
+  </div>
+  
+  <!-- Chatbot penceresi -->
+  <div id="chatbot-container" class="hidden">
+    <div id="chatbot-header">
+      <span>Yemek Asistanı</span>
+      <button id="chatbot-close">&times;</button>
+    </div>
+    <div id="chatbot-messages"></div>
+    <div id="chatbot-input-container">
+      <input type="text" id="chatbot-input" placeholder="Bir malzeme yazın..." />
+      <button id="chatbot-send">Gönder</button>
+    </div>
+  </div>
+</body>
+</html>

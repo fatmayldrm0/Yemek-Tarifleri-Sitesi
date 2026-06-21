@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="En lezzetli yemek tarifleri burada! Kahvaltılıklar, ana yemekler, tatlılar ve daha fazlası için tariflerimizi keşfedin.">
+    <title>Kabak Mücver Tarifi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script1.js" defer></script>
+    <script src="chatbot.js" defer></script>
+    <link rel="icon" href="yemekler/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="tarifler">
+    <header>
+        <div class="logo">Lezzetli Yemek Tarifleri</div>
+        <div class="nav-container">
+            <nav>
+                <ul class="orta-menu">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="arama-formu">
+                <i class="fas fa-search arama-ikonu"></i>
+                <input type="text" id="aramaKutusu" placeholder="Tarif ara...">
+                <ul id="sonucListesi" class="sonuc-listesi"></ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <aside class="kategori-sutun">
+            <h2>Kategoriler</h2>
+            <ul>
+                <li><img src="yemekler/patateskroket.jpg" alt="Aperatifler Resim"> <a href="aperatifler.html">Aperatifler</a></li>
+                <li><img src="yemekler/tonbaliklisalata.jpg" alt="Diyet Yemekleri Resim"> <a href="diyetyemekleri.html">Diyet Yemekleri</a></li>
+                <li><img src="yemekler/kahvalti.jpg" alt="Kahvaltı Resim"> <a href="kahvalti.html">Kahvaltı</a></li>
+                <li><img src="yemekler/domatescorbasi.jpg" alt="Çorba Resim"> <a href="corbalar.html">Çorbalar</a></li>
+                <li><img src="yemekler/iclikofte.jpg" alt="Ana Yemekler Resim"> <a href="anayemekler.html">Ana Yemekler</a></li>
+                <li><img src="yemekler/fistiklikadayif.jpg" alt="Tatlılar Resim"> <a href="tatlilar.html">Tatlılar</a></li>
+                <li><img src="yemekler/icecekler.jpg" alt="İçecekler Resim"> <a href="icecekler.html">İçecekler</a></li>
+            </ul>
+        </aside>
+
+        <div class="tarif-container">
+            <h1>Kabak Mücver Tarifi</h1>
+            <img src="yemekler/kabakmücver.jpg" alt="Kabak Mücver" style="width: 800px; height: 550px;">
+
+            <div class="bilgi">
+                <div><strong>Kişi Sayısı:</strong> 4</div>
+                <div><strong>Hazırlık Süresi:</strong> 15 dakika</div>
+                <div><strong>Pişirme Süresi:</strong> 20 dakika</div>
+            </div>
+
+            <h2><i class="fas fa-shopping-cart"></i>Kabak Mücver İçin Malzemeler</h2>
+            <ul>
+                <li>3 adet orta boy kabak</li>
+                <li>2 adet yumurta</li>
+                <li>1 çay bardağı beyaz peynir (ezilmiş)</li>
+                <li>1/2 demet dereotu (ince kıyılmış)</li>
+                <li>3-4 dal taze soğan</li>
+                <li>1 su bardağı un</li>
+                <li>1 çay kaşığı kabartma tozu</li>
+                <li>Tuz, karabiber</li>
+            </ul>
+
+            <p><strong>Kızartmak İçin:</strong></p>
+            <ul>
+                <li>Sıvı yağ</li>
+            </ul>
+
+            <h2><i class="fas fa-utensils"></i>Kabak Mücver Nasıl Yapılır?</h2>
+            <ol>
+                <li>Kabakları rendeleyin, tuzlayıp 10 dakika bekletin ve suyunu iyice sıkın.</li>
+                <li>Yumurtaları ekleyin, üzerine peynir, dereotu, taze soğan, un ve baharatları ekleyin.</li>
+                <li>Tüm malzemeyi karıştırarak koyu kıvamlı bir harç elde edin.</li>
+                <li>Tavaya az miktarda sıvı yağ koyup kızdırın.</li>
+                <li>Kaşıkla harçtan alıp tavaya bırakın ve her iki tarafını da altın rengi alana kadar pişirin.</li>
+                <li>Kağıt havluya alarak fazla yağını süzdürün ve sıcak servis yapın.</li>
+            </ol>
+
+            <h2><i class="fas fa-concierge-bell"></i>Afiyet Olsun!</h2>
+
+            <p class="kalori">Bir porsiyon: yaklaşık 220 kalori</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lezzetli Yemek Tarifleri</p>
+        <p>Tüm hakları saklıdır.</p>
+
+        <div class="sosyal-medya">
+            <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>    
+    <!-- Chatbot simgesi -->
+<div id="chatbot-toggle">
+    <i class="fas fa-comment-alt"></i>
+  </div>
+  
+  <!-- Chatbot penceresi -->
+  <div id="chatbot-container" class="hidden">
+    <div id="chatbot-header">
+      <span>Yemek Asistanı</span>
+      <button id="chatbot-close">&times;</button>
+    </div>
+    <div id="chatbot-messages"></div>
+    <div id="chatbot-input-container">
+      <input type="text" id="chatbot-input" placeholder="Bir malzeme yazın..." />
+      <button id="chatbot-send">Gönder</button>
+    </div>
+  </div>
+</body>
+</html>

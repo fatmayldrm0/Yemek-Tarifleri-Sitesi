@@ -1,0 +1,526 @@
+body {
+    margin: 0; /* Varsayılan body boşluklarını kaldır */
+    font-family: sans-serif; /* Daha iyi okunabilirlik için varsayılan bir yazı tipi ekle */
+    background-color: #fbebc0;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8b400;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem; /* Logonun altına biraz boşluk ekle */
+    color: white;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+  
+  nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff7043;
+    font-weight: bold;
+}
+
+  /* Menü ve arama kutusunu hizalama */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+/* Menü öğelerini ortala */
+.orta-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0 auto;
+  padding: 0;
+  justify-content: center;
+}
+
+.orta-menu li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+
+.arama-formu {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.arama-formu input {
+    padding: 8px 12px 8px 35px; /* ikon için boşluk bırak */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Arama ikonu */
+.arama-ikonu {
+    position: absolute;
+    left: 10px;
+    color: #888;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.sonuc-listesi {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: white;
+  list-style: none;
+  border: 1px solid #ddd;
+  border-top: none;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+  display: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sonuc-listesi li {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.sonuc-listesi li:hover {
+  background-color: #f5f5f5;
+}
+
+  
+.hero-section {
+  background-image: url('yemekler/arkaplan.jpg'); /* kendi görsel yolunu kullan */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 180px; /* yüksekliği artır */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.hero-section h1 {
+  text-shadow: 2px 2px 4px #ff8c00;
+  font-size: 2rem;
+  margin-left: 200px; /* Sağa kaydırır */
+  margin-top: 125px;    
+}
+
+
+  
+  main {
+    display: flex; /* Düzen için flexbox kullan */
+    padding: 1rem; /* Ana içeriğin etrafına dolgu ekle */
+  }
+  
+  .kategori-sutun {
+    position: sticky;
+    top: 80px; /* Sayfanın üst kısmına sabitlenecek */
+    width: 200px;
+    height: 400px;
+    margin-right: 20px;
+    background-color: #fbebc0;
+    padding: 1rem;
+    border-radius: 5px; /* Yuvarlak köşeler ekledik */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1); /* Hafif gölge ekledik */
+}
+
+
+.kategori-sutun h2 {
+    color: #333; /* Başlık rengini koyulaştırdık */
+    margin-bottom: 10px;
+}
+
+.kategori-sutun ul {
+    list-style: none; /* Liste işaretlerini kaldırdık */
+    padding: 0;
+}
+
+.kategori-sutun li {
+    margin-bottom: 5px;
+    transform: scale(1.2); 
+}
+
+/* ... diğer CSS kodlarınız ... */
+
+.kategori-sutun ul li {
+    display: flex; /* Flexbox kullanarak resim ve metni yan yana yerleştiriyoruz */
+    align-items: center; /* Dikey olarak ortalamak için */
+    margin-bottom: 10px;
+}
+
+.kategori-sutun ul li img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    box-shadow: 0 2px 5px rgba(216, 122, 7, 0.3); /* Başlangıçta hafif bir gölge */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease; /* Yeni geçiş efekti ekledik */
+}
+
+.kategori-sutun ul li:hover img {
+    transform: scale(1.2); /* Daha belirgin büyütme */
+    box-shadow: 0 8px 15px rgba(216, 122, 7, 0.3); /* Daha belirgin ve renkli gölge */
+    filter: brightness(1.2) contrast(1.2); /* Parlaklık ve kontrast artırma efekti */
+}
+
+
+
+/* ... diğer CSS kodlarınız ... */
+
+
+.kategori-sutun li a {
+    text-decoration: none;
+    color: #333; /* Bağlantı rengini koyulaştırdık */
+    display: block; /* Bağlantıları tüm satırı kaplayacak şekilde ayarladık */
+    padding: 8px 12px; /* Bağlantılara dolgu ekledik */
+    border-radius: 3px; /* Bağlantılara yuvarlak köşeler ekledik */
+    transition: background-color 0.3s; /* Geçiş efekti ekledik */
+}
+
+.kategori-sutun li a:hover {
+    background-color: #f0f0f0; /* Fare üzerine geldiğinde arka plan rengini değiştirdik */
+    text-decoration: none;
+}
+
+
+.icerik-alani {
+  flex: 1; /* Bu div'in kalan alanı kaplamasına izin ver */
+}
+  
+  .slider {
+    width: 100%; /* Slider'ı duyarlı hale getir */
+    margin-bottom: 20px;
+  }
+  
+  .populer-tarifler {
+    margin-bottom: 20px;
+  }
+  
+  .tarifler-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarif-kart {
+    width: 250px;
+    height: auto;
+    text-align: center;
+    background-color: #ffcc80;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarif-kart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.tarif-kart img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-bottom: 2px solid #f8b400;
+}
+
+.tarif-kart p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #333;
+}
+  
+footer {
+    text-align: center; /* Footer'ı ortalar */
+    background-color: #f8b400; /* Footer arka plan rengi */
+    color: #fff; /* Yazı rengi */
+    padding: 20px 0; /* Üst ve alt boşluk */
+}
+
+footer p {
+    font-size: 16px; /* Copyright metninin boyutu */
+    margin-bottom: 15px;
+}
+
+.sosyal-medya a {
+    margin: 0 10px; /* Sosyal medya simgeleri arasındaki boşluk */
+    text-decoration: none; /* Bağlantılardaki alt çizgiyi kaldırır */
+}
+
+.sosyal-medya i {
+    font-size: 40px; /* Simge boyutunu büyütüyoruz */
+    color: #fff; /* Simgelerin rengi beyaz */
+    transition: transform 0.3s ease, color 0.3s ease; /* Hover efekti */
+}
+
+.sosyal-medya a:hover i {
+    transform: scale(1.2); /* Hover ile simgeyi büyütme */
+    color: #ff6f61; /* Hover sırasında renk değişir */
+}
+
+  
+  .slider {
+    position: relative;
+    max-width: 700px;  /* Slaytın maksimum genişliği */
+    margin: 0 auto;    /* Ortalamak için */
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.slides {
+    position: relative;
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    transition: opacity 1s ease-in-out;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 500px;
+    display: block;
+    border-radius: 10px;
+}
+  
+  .prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .prev {
+    left: 10px;
+  }
+  
+  .next {
+    right: 10px;
+  }
+  
+  /* Duyarlı Tasarım (kesme noktalarını gerektiği gibi ayarlayın) */
+  @media (max-width: 768px) {
+    .kategori-sutun {
+      width: 100%;
+      margin-right: 0;
+    }
+    .tarifler-container {
+      flex-direction: column; /* Daha küçük ekranlarda kartları dikey olarak yığın */
+    }
+    .tarif-kart {
+      width: 100%;
+    }
+  }
+  
+
+  .iletisim-section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fbebc0;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+.hakkimizda-img {
+  width: 60%; 
+}
+
+
+
+.bilgi {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: nowrap;
+}
+
+.bilgi div {
+  background-color: #f8b400;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+.kalori {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #000000;
+}
+
+h2 i {
+  margin-right: 8px;
+  color: #ff9800; /* Turuncu tonu */
+}
+
+.tarif-container img {
+  width: 800px; /* Resmin tüm genişliği kapsamasını sağlar. */
+  height: 550px; /* Resmin boyutunu orantılı şekilde korur. */
+}
+
+
+#chatbot-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #f57c00;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+  font-size: 24px;
+}
+
+#chatbot-container {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 300px;
+  max-height: 400px;
+  background-color: #f9f1de;
+  border: 1px solid #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #e3984d;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#chatbot-header {
+  background-color: #f57c00;
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#chatbot-messages {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+#chatbot-input-container {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+#chatbot-input {
+  flex-grow: 1;
+  padding: 5px;
+  font-size: 14px;
+}
+
+#chatbot-send {
+  padding: 5px 10px;
+  background-color: #f57c00;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+  border-radius: 4px;
+}
+
+.message {
+  margin-bottom: 8px;
+}
+
+.message.user {
+  color: #f57c00; /* siz */
+}
+
+.message.bot {
+  color: #000000; /* asistan */
+}
